@@ -1,0 +1,1 @@
+[External wiki](https://skypeer.net/wiki)
